@@ -1,27 +1,49 @@
 
-<section id="wilayah">
-  <h2>Wilayah Kecamatan Andir</h2>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peta Kecamatan Andir Bandung</title>
+
+  <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>PETA KECAMATAN ANDIR</h1>
+  <p>Kota Bandung - Provinsi Jawa Barat</p>
+</header>
+
+<main>
+  <section class="info">
+    <h2>Peta Batas Wilayah Administrasi</h2>
+    <p>
+      Peta batas wilayah Kecamatan Andir
+      beserta enam kelurahan.
+    </p>
+  </section>
+
+  <div id="map"></div>
+
+  <section class="legend">
+    <h2>Daftar Kelurahan</h2>
+    <div id="daftar"></div>
+  </section>
+</main>
+
+<footer>
   <p>
-    Kecamatan Andir merupakan bagian dari
-    Kota Bandung, Provinsi Jawa Barat.
-    Kecamatan Andir terdiri dari 6 kelurahan.
+    Peta Administrasi Kecamatan Andir |
+    Kota Bandung
   </p>
+</footer>
 
-  <h3>Batas Wilayah</h3>
-  <ul>
-    <li>Utara: Kecamatan Cicendo</li>
-    <li>Timur: Kecamatan Sumur Bandung</li>
-    <li>Selatan: Kecamatan Astana Anyar</li>
-    <li>Barat: Kota Cimahi</li>
-  </ul>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
 
-  <h3>Kelurahan</h3>
-  <ol>
-    <li>Kelurahan Campaka</li>
-    <li>Kelurahan Ciroyom</li>
-    <li>Kelurahan Dungus Cariang</li>
-    <li>Kelurahan Garuda</li>
-    <li>Kelurahan Kebon Jeruk</li>
-    <li>Kelurahan Maleber</li>
-  </ol>
-</section>
+</body>
+</html>
